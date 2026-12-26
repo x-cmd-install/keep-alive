@@ -14,14 +14,14 @@ x install keep-alive
 
 ## 代码洞察
 
-合计: **39,352** 行代码（覆盖前 5 种语言、共 **242** 个文件）。
+合计: **39,538** 行代码（覆盖前 5 种语言、共 **244** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
 | Go | 34,573 | 3,081 | 3,239 | 204 |
 | Swift | 3,836 | 289 | 457 | 24 |
+| Sh | 548 | 129 | 78 | 10 |
 | Python | 445 | 4 | 55 | 5 |
-| Sh | 362 | 99 | 53 | 8 |
 | Xml | 49 | 0 | 0 | 1 |
 
 ## 源代码
@@ -31,7 +31,7 @@ x install keep-alive
 
 ## 发布
 
-- **最新版本**: `v2.1.1` (2026-12-25)
+- **最新版本**: `v2.1.2` (2026-12-25)
 - **最近提交**: 2026-12-25
 - **Release 含资产**: 21 个
 
@@ -41,44 +41,44 @@ x install keep-alive
 
 ## 累计统计
 
-- **发布数**: 29 · **已合并 PR**: 22 · **开放 PR**: 1 · **已关闭 issue**: 2 · **开放 issue**: 0 · **提交数**: 301
+- **发布数**: 30 · **已合并 PR**: 25 · **开放 PR**: 0 · **已关闭 issue**: 2 · **开放 issue**: 0 · **提交数**: 311
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 2 | 4 | 1 | 0 | 0 | 32 |
-| last60d | 2026-10-26 | 3 | 4 | 1 | 0 | 0 | 32 |
-| 90d | 2026-09-26 | 4 | 5 | 1 | 1 | 0 | 123 |
-| last180d | 2026-06-28 | 4 | 5 | 1 | 1 | 0 | 123 |
-| 360d | 2025-12-30 | 8 | 8 | 1 | 1 | 0 | 189 |
-| last720d | 2025-01-04 | 20 | 16 | 1 | 2 | 0 | 264 |
+| 30d | 2026-11-26 | 3 | 7 | 0 | 0 | 0 | 39 |
+| last60d | 2026-10-27 | 3 | 7 | 0 | 0 | 0 | 39 |
+| 90d | 2026-09-27 | 5 | 8 | 0 | 1 | 0 | 130 |
+| last180d | 2026-06-29 | 5 | 8 | 0 | 1 | 0 | 130 |
+| 360d | 2025-12-31 | 9 | 11 | 0 | 1 | 0 | 196 |
+| last720d | 2025-01-05 | 21 | 19 | 0 | 2 | 0 | 274 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [checksums.txt](https://github.com/stigoleg/keep-alive/releases/download/v2.1.1/checksums.txt) | 1.9 KiB | `other` |
-| [keepalive_2.1.1_darwin_universal.tar.gz](https://github.com/stigoleg/keep-alive/releases/download/v2.1.1/keepalive_2.1.1_darwin_universal.tar.gz) | 6.3 MiB | `native/darwin/x64` |
-| [KeepAlive_2.1.1_darwin_universal.zip](https://github.com/stigoleg/keep-alive/releases/download/v2.1.1/KeepAlive_2.1.1_darwin_universal.zip) | 8.3 MiB | `native/darwin/x64` |
-| [keepalive_2.1.1_linux_386.apk](https://github.com/stigoleg/keep-alive/releases/download/v2.1.1/keepalive_2.1.1_linux_386.apk) | 3.3 MiB | `other` |
-| [keepalive_2.1.1_linux_386.deb](https://github.com/stigoleg/keep-alive/releases/download/v2.1.1/keepalive_2.1.1_linux_386.deb) | 3.2 MiB | `other` |
-| [keepalive_2.1.1_linux_386.rpm](https://github.com/stigoleg/keep-alive/releases/download/v2.1.1/keepalive_2.1.1_linux_386.rpm) | 3.3 MiB | `other` |
-| [keepalive_2.1.1_linux_386.tar.gz](https://github.com/stigoleg/keep-alive/releases/download/v2.1.1/keepalive_2.1.1_linux_386.tar.gz) | 3.2 MiB | `native/unknown` |
-| [keepalive_2.1.1_linux_amd64.apk](https://github.com/stigoleg/keep-alive/releases/download/v2.1.1/keepalive_2.1.1_linux_amd64.apk) | 3.5 MiB | `native/linux/x64` |
-| [keepalive_2.1.1_linux_amd64.deb](https://github.com/stigoleg/keep-alive/releases/download/v2.1.1/keepalive_2.1.1_linux_amd64.deb) | 3.4 MiB | `native/linux/x64` |
-| [keepalive_2.1.1_linux_amd64.rpm](https://github.com/stigoleg/keep-alive/releases/download/v2.1.1/keepalive_2.1.1_linux_amd64.rpm) | 3.5 MiB | `native/linux/x64` |
-| [keepalive_2.1.1_linux_amd64.tar.gz](https://github.com/stigoleg/keep-alive/releases/download/v2.1.1/keepalive_2.1.1_linux_amd64.tar.gz) | 3.4 MiB | `native/linux/x64` |
-| [keepalive_2.1.1_linux_arm64.apk](https://github.com/stigoleg/keep-alive/releases/download/v2.1.1/keepalive_2.1.1_linux_arm64.apk) | 3.1 MiB | `native/linux/arm64` |
-| [keepalive_2.1.1_linux_arm64.deb](https://github.com/stigoleg/keep-alive/releases/download/v2.1.1/keepalive_2.1.1_linux_arm64.deb) | 3.0 MiB | `native/linux/arm64` |
-| [keepalive_2.1.1_linux_arm64.rpm](https://github.com/stigoleg/keep-alive/releases/download/v2.1.1/keepalive_2.1.1_linux_arm64.rpm) | 3.1 MiB | `native/linux/arm64` |
-| [keepalive_2.1.1_linux_arm64.tar.gz](https://github.com/stigoleg/keep-alive/releases/download/v2.1.1/keepalive_2.1.1_linux_arm64.tar.gz) | 3.1 MiB | `native/linux/arm64` |
-| [keepalive_2.1.1_linux_armv7.apk](https://github.com/stigoleg/keep-alive/releases/download/v2.1.1/keepalive_2.1.1_linux_armv7.apk) | 3.3 MiB | `native/linux/arm` |
-| [keepalive_2.1.1_linux_armv7.deb](https://github.com/stigoleg/keep-alive/releases/download/v2.1.1/keepalive_2.1.1_linux_armv7.deb) | 3.2 MiB | `native/linux/arm` |
-| [keepalive_2.1.1_linux_armv7.rpm](https://github.com/stigoleg/keep-alive/releases/download/v2.1.1/keepalive_2.1.1_linux_armv7.rpm) | 3.2 MiB | `native/linux/arm` |
-| [keepalive_2.1.1_linux_armv7.tar.gz](https://github.com/stigoleg/keep-alive/releases/download/v2.1.1/keepalive_2.1.1_linux_armv7.tar.gz) | 3.2 MiB | `native/linux/arm` |
-| [keepalive_2.1.1_windows_amd64.zip](https://github.com/stigoleg/keep-alive/releases/download/v2.1.1/keepalive_2.1.1_windows_amd64.zip) | 6.6 MiB | `native/win/x64` |
-| [keepalive_2.1.1_windows_arm64.zip](https://github.com/stigoleg/keep-alive/releases/download/v2.1.1/keepalive_2.1.1_windows_arm64.zip) | 5.9 MiB | `native/win/arm64` |
+| [checksums.txt](https://github.com/stigoleg/keep-alive/releases/download/v2.1.2/checksums.txt) | 1.9 KiB | `other` |
+| [keepalive_2.1.2_darwin_universal.tar.gz](https://github.com/stigoleg/keep-alive/releases/download/v2.1.2/keepalive_2.1.2_darwin_universal.tar.gz) | 6.3 MiB | `native/darwin/x64` |
+| [KeepAlive_2.1.2_darwin_universal.zip](https://github.com/stigoleg/keep-alive/releases/download/v2.1.2/KeepAlive_2.1.2_darwin_universal.zip) | 8.3 MiB | `native/darwin/x64` |
+| [keepalive_2.1.2_linux_386.apk](https://github.com/stigoleg/keep-alive/releases/download/v2.1.2/keepalive_2.1.2_linux_386.apk) | 3.3 MiB | `other` |
+| [keepalive_2.1.2_linux_386.deb](https://github.com/stigoleg/keep-alive/releases/download/v2.1.2/keepalive_2.1.2_linux_386.deb) | 3.2 MiB | `other` |
+| [keepalive_2.1.2_linux_386.rpm](https://github.com/stigoleg/keep-alive/releases/download/v2.1.2/keepalive_2.1.2_linux_386.rpm) | 3.3 MiB | `other` |
+| [keepalive_2.1.2_linux_386.tar.gz](https://github.com/stigoleg/keep-alive/releases/download/v2.1.2/keepalive_2.1.2_linux_386.tar.gz) | 3.2 MiB | `native/unknown` |
+| [keepalive_2.1.2_linux_amd64.apk](https://github.com/stigoleg/keep-alive/releases/download/v2.1.2/keepalive_2.1.2_linux_amd64.apk) | 3.5 MiB | `native/linux/x64` |
+| [keepalive_2.1.2_linux_amd64.deb](https://github.com/stigoleg/keep-alive/releases/download/v2.1.2/keepalive_2.1.2_linux_amd64.deb) | 3.4 MiB | `native/linux/x64` |
+| [keepalive_2.1.2_linux_amd64.rpm](https://github.com/stigoleg/keep-alive/releases/download/v2.1.2/keepalive_2.1.2_linux_amd64.rpm) | 3.5 MiB | `native/linux/x64` |
+| [keepalive_2.1.2_linux_amd64.tar.gz](https://github.com/stigoleg/keep-alive/releases/download/v2.1.2/keepalive_2.1.2_linux_amd64.tar.gz) | 3.4 MiB | `native/linux/x64` |
+| [keepalive_2.1.2_linux_arm64.apk](https://github.com/stigoleg/keep-alive/releases/download/v2.1.2/keepalive_2.1.2_linux_arm64.apk) | 3.1 MiB | `native/linux/arm64` |
+| [keepalive_2.1.2_linux_arm64.deb](https://github.com/stigoleg/keep-alive/releases/download/v2.1.2/keepalive_2.1.2_linux_arm64.deb) | 3.0 MiB | `native/linux/arm64` |
+| [keepalive_2.1.2_linux_arm64.rpm](https://github.com/stigoleg/keep-alive/releases/download/v2.1.2/keepalive_2.1.2_linux_arm64.rpm) | 3.1 MiB | `native/linux/arm64` |
+| [keepalive_2.1.2_linux_arm64.tar.gz](https://github.com/stigoleg/keep-alive/releases/download/v2.1.2/keepalive_2.1.2_linux_arm64.tar.gz) | 3.1 MiB | `native/linux/arm64` |
+| [keepalive_2.1.2_linux_armv7.apk](https://github.com/stigoleg/keep-alive/releases/download/v2.1.2/keepalive_2.1.2_linux_armv7.apk) | 3.3 MiB | `native/linux/arm` |
+| [keepalive_2.1.2_linux_armv7.deb](https://github.com/stigoleg/keep-alive/releases/download/v2.1.2/keepalive_2.1.2_linux_armv7.deb) | 3.2 MiB | `native/linux/arm` |
+| [keepalive_2.1.2_linux_armv7.rpm](https://github.com/stigoleg/keep-alive/releases/download/v2.1.2/keepalive_2.1.2_linux_armv7.rpm) | 3.2 MiB | `native/linux/arm` |
+| [keepalive_2.1.2_linux_armv7.tar.gz](https://github.com/stigoleg/keep-alive/releases/download/v2.1.2/keepalive_2.1.2_linux_armv7.tar.gz) | 3.2 MiB | `native/linux/arm` |
+| [keepalive_2.1.2_windows_amd64.zip](https://github.com/stigoleg/keep-alive/releases/download/v2.1.2/keepalive_2.1.2_windows_amd64.zip) | 6.6 MiB | `native/win/x64` |
+| [keepalive_2.1.2_windows_arm64.zip](https://github.com/stigoleg/keep-alive/releases/download/v2.1.2/keepalive_2.1.2_windows_arm64.zip) | 5.9 MiB | `native/win/arm64` |
 
 ## 改进这些数据
 
@@ -89,4 +89,4 @@ keep-alive 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/instal
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261225.yml` · 2026-12-25T07:07:42Z._
+_数据快照: `data/card/261226.yml` · 2026-12-26T06:58:08Z._
