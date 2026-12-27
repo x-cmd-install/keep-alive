@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 1981,
       "digest": "sha256:86261a93bb52e222cb4d7e2a01117a94ccd436ef937356b51e2bca8b11e99f21",
-      "download_count": 18,
+      "download_count": 19,
       "created_at": "2026-12-25T17:22:00Z",
       "updated_at": "2026-12-25T17:22:01Z",
       "browser_download_url": "https://github.com/stigoleg/keep-alive/releases/download/v2.1.2/checksums.txt"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 6555097,
       "digest": "sha256:5b15b30c3dbf5ec6d959794200027ab4fb9733560a730365583fe873acaba1bf",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-25T17:21:57Z",
       "updated_at": "2026-12-25T17:21:59Z",
       "browser_download_url": "https://github.com/stigoleg/keep-alive/releases/download/v2.1.2/keepalive_2.1.2_darwin_universal.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 8654800,
       "digest": "sha256:8583cb4a6a8b90e1370c322743959b188541289cafff4ccf8256ace6b0e382e6",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-25T17:22:01Z",
       "updated_at": "2026-12-25T17:22:03Z",
       "browser_download_url": "https://github.com/stigoleg/keep-alive/releases/download/v2.1.2/KeepAlive_2.1.2_darwin_universal.zip"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 3547735,
       "digest": "sha256:74aaf8ba7d8517f6b5694eafaecdec0589a451b5845689c74cfbd59065230c63",
-      "download_count": 2,
+      "download_count": 4,
       "created_at": "2026-12-25T17:21:57Z",
       "updated_at": "2026-12-25T17:21:58Z",
       "browser_download_url": "https://github.com/stigoleg/keep-alive/releases/download/v2.1.2/keepalive_2.1.2_linux_amd64.tar.gz"
@@ -751,7 +751,7 @@
       "state": "uploaded",
       "size": 6896915,
       "digest": "sha256:8ebaa4e8eea0519b0a9d6720002d56ee680d141cb3725678dc2853ed30d461d5",
-      "download_count": 3,
+      "download_count": 11,
       "created_at": "2026-12-25T17:21:57Z",
       "updated_at": "2026-12-25T17:22:00Z",
       "browser_download_url": "https://github.com/stigoleg/keep-alive/releases/download/v2.1.2/keepalive_2.1.2_windows_amd64.zip"
@@ -787,7 +787,7 @@
       "state": "uploaded",
       "size": 6156326,
       "digest": "sha256:1a3dd9784a6e41ba43c83542f41b098dc35f1b6dc4fad94beb318896b4a478d2",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-25T17:21:57Z",
       "updated_at": "2026-12-25T17:22:07Z",
       "browser_download_url": "https://github.com/stigoleg/keep-alive/releases/download/v2.1.2/keepalive_2.1.2_windows_arm64.zip"
